@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Tradução</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #0f0f23; color: white; }
+        .language-selector { margin-bottom: 20px; }
+        select { padding: 10px; background: #1a1a2e; color: white; border: 1px solid #8b5cf6; border-radius: 5px; }
+        .test-content { margin-top: 20px; }
+        .test-item { margin: 10px 0; padding: 10px; background: #1a1a2e; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="language-selector">
+        <label>Idioma: </label>
+        <select id="language-select">
+            <option value="pt-BR">🇧🇷 Português</option>
+            <option value="en-US">🇺🇸 English</option>
+            <option value="de">🇩🇪 Deutsch</option>
+        </select>
+    </div>
+
+    <div class="test-content">
+        <h1 data-i18n="profile.name">Beatriz Ferrari</h1>
+        <h2 data-i18n="profile.title">Engenheira Elétrica</h2>
+        <p data-i18n="profile.position">Engenheira de Qualidade</p>
+        
+        <div class="test-item">
+            <h3 data-i18n="tabs.about">Sobre</h3>
+            <p data-i18n="about.description1">Engenheira Elétrica formada pela UFABC...</p>
+        </div>
+        
+        <div class="test-item">
+            <h3 data-i18n="about.professionalHighlights">Destaques Profissionais</h3>
+            <h4 data-i18n="about.industryExperience.title">Experiência Industrial</h4>
+            <p data-i18n="about.industryExperience.description">4+ anos na indústria automobilística...</p>
+        </div>
+    </div>
+
+    <script src="assets/js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System - Componentes</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'engineering': {
+                            'purple': '#6B46C1',
+                            'lavender': '#C7D2FE',
+                            'blue': '#2563EB',
+                            'dark-blue': '#1E40AF',
+                            'yellow': '#FCD34D',
+                            'white': '#FFFFFF',
+                            'gray-light': '#F8FAFC',
+                            'gray-dark': '#334155'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-gray-50 p-8">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="heading-1 text-center mb-12">Design System - Componentes</h1>
+        
+        <!-- Typography Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Tipografia</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card card-body">
+                    <h3 class="heading-3 mb-4">Headings</h3>
+                    <h1 class="heading-1 mb-2">Heading 1</h1>
+                    <h2 class="heading-2 mb-2">Heading 2</h2>
+                    <h3 class="heading-3 mb-2">Heading 3</h3>
+                    <h4 class="heading-4 mb-2">Heading 4</h4>
+                    <h5 class="heading-5 mb-2">Heading 5</h5>
+                    <h6 class="heading-6">Heading 6</h6>
+                </div>
+                <div class="card card-body">
+                    <h3 class="heading-3 mb-4">Body Text</h3>
+                    <p class="text-lead mb-4">Este é um texto lead para introduções importantes.</p>
+                    <p class="text-body mb-4">Este é o texto body padrão para conteúdo regular.</p>
+                    <p class="text-body-sm mb-4">Este é um texto body menor para detalhes.</p>
+                    <p class="text-caption mb-4">Este é um texto caption para legendas.</p>
+                    <p class="text-overline">Este é um texto overline</p>
+                    <code class="text-code">console.log('Hello World');</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Botões</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-4">Variações</h3>
+                    <div class="space-y-4">
+                        <button class="btn btn-primary w-full">Primary Button</button>
+                        <button class="btn btn-secondary w-full">Secondary Button</button>
+                        <button class="btn btn-outline w-full">Outline Button</button>
+                        <button class="btn btn-ghost w-full">Ghost Button</button>
+                        <button class="btn btn-accent w-full">Accent Button</button>
+                    </div>
+                </div>
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-4">Tamanhos</h3>
+                    <div class="space-y-4">
+                        <button class="btn btn-primary btn-xs w-full">Extra Small</button>
+                        <button class="btn btn-primary btn-sm w-full">Small</button>
+                        <button class="btn btn-primary w-full">Default</button>
+                        <button class="btn btn-primary btn-lg w-full">Large</button>
+                        <button class="btn btn-primary btn-xl w-full">Extra Large</button>
+                    </div>
+                </div>
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-4">Estados</h3>
+                    <div class="space-y-4">
+                        <button class="btn btn-primary w-full">Normal</button>
+                        <button class="btn btn-primary w-full" disabled>Disabled</button>
+                        <button class="btn btn-primary loading w-full">Loading</button>
+                        <div class="flex gap-2 justify-center">
+                            <button class="btn btn-primary btn-icon">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path>
+                                </svg>
+                            </button>
+                            <button class="btn btn-secondary btn-icon">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Cards</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Card Padrão</h3>
+                        <p class="card-subtitle">Com header e footer</p>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Este é um card padrão com todas as seções disponíveis.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary btn-sm">Ação</button>
+                    </div>
+                </div>
+                
+                <div class="card card-engineering">
+                    <div class="card-body">
+                        <h3 class="card-title">Card Engineering</h3>
+                        <p class="card-text">Card com tema de engenharia e cores específicas.</p>
+                        <button class="btn btn-outline btn-sm mt-4">Ver Mais</button>
+                    </div>
+                </div>
+                
+                <div class="card card-elevated">
+                    <div class="card-body">
+                        <h3 class="card-title">Card Elevado</h3>
+                        <p class="card-text">Card com sombra mais pronunciada para destaque.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Formulários</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-6">Campos de Entrada</h3>
+                    <form class="space-y-6">
+                        <div class="form-group">
+                            <label class="form-label required">Nome Completo</label>
+                            <input type="text" class="form-input" placeholder="Digite seu nome">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">E-mail</label>
+                            <input type="email" class="form-input" placeholder="seu@email.com">
+                            <p class="form-help">Usaremos este e-mail para contato.</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Área de Atuação</label>
+                            <select class="form-input form-select">
+                                <option>Selecione uma opção</option>
+                                <option>Engenharia Civil</option>
+                                <option>Engenharia Mecânica</option>
+                                <option>Engenharia Elétrica</option>
+                                <option>Engenharia de Software</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Mensagem</label>
+                            <textarea class="form-input form-textarea" placeholder="Digite sua mensagem"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-full">Enviar Formulário</button>
+                    </form>
+                </div>
+                
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-6">Estados dos Campos</h3>
+                    <div class="space-y-6">
+                        <div class="form-group">
+                            <label class="form-label">Campo Normal</label>
+                            <input type="text" class="form-input" placeholder="Estado normal">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Campo com Erro</label>
+                            <input type="text" class="form-input error" placeholder="Campo inválido">
+                            <p class="form-error">Este campo é obrigatório.</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Campo com Sucesso</label>
+                            <input type="text" class="form-input success" placeholder="Campo válido">
+                            <p class="form-success">Campo preenchido corretamente.</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Campo Desabilitado</label>
+                            <input type="text" class="form-input" placeholder="Campo desabilitado" disabled>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Badges & Progress Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Badges e Progresso</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-6">Badges</h3>
+                    <div class="flex flex-wrap gap-3 mb-6">
+                        <span class="badge badge-primary">Primary</span>
+                        <span class="badge badge-secondary">Secondary</span>
+                        <span class="badge badge-accent">Accent</span>
+                        <span class="badge badge-gray">Gray</span>
+                        <span class="badge badge-outline">Outline</span>
+                    </div>
+                    
+                    <h4 class="heading-5 mb-4">Habilidades Técnicas</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="badge badge-primary">JavaScript</span>
+                        <span class="badge badge-secondary">Python</span>
+                        <span class="badge badge-accent">AutoCAD</span>
+                        <span class="badge badge-gray">MATLAB</span>
+                        <span class="badge badge-outline">SolidWorks</span>
+                    </div>
+                </div>
+                
+                <div class="card card-body">
+                    <h3 class="heading-4 mb-6">Barras de Progresso</h3>
+                    <div class="space-y-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress progress-lg">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">AutoCAD</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress progress-sm">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Elements Section -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Elementos de Engenharia</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="card card-body engineering-pattern">
+                    <h3 class="heading-4 mb-4">Padrão de Engenharia</h3>
+                    <p class="text-body">Background com padrão geométrico inspirado em elementos de engenharia.</p>
+                </div>
+                
+                <div class="card card-body blueprint-grid">
+                    <h3 class="heading-4 mb-4">Grid Blueprint</h3>
+                    <p class="text-body">Background com grid similar a plantas técnicas e blueprints.</p>
+                </div>
+            </div>
+            
+            <div class="mt-8 p-8 engineering-gradient rounded-2xl text-white text-center">
+                <h3 class="heading-3 text-white mb-4">Gradiente de Engenharia</h3>
+                <p class="text-lead text-white/90">Gradiente com as cores principais do tema de engenharia.</p>
+            </div>
+        </section>
+
+        <!-- Animation Examples -->
+        <section class="mb-16">
+            <h2 class="heading-2 mb-8">Animações</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="card card-body text-center animate-fade-in">
+                    <div class="text-4xl mb-2">📈</div>
+                    <p class="text-caption">Fade In</p>
+                </div>
+                <div class="card card-body text-center animate-slide-up">
+                    <div class="text-4xl mb-2">⬆️</div>
+                    <p class="text-caption">Slide Up</p>
+                </div>
+                <div class="card card-body text-center animate-float">
+                    <div class="text-4xl mb-2">🎈</div>
+                    <p class="text-caption">Float</p>
+                </div>
+                <div class="card card-body text-center animate-pulse">
+                    <div class="text-4xl mb-2">💓</div>
+                    <p class="text-caption">Pulse</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
